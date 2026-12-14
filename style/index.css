@@ -1,0 +1,120 @@
+/* Панель Stile Lab: используется системная палитра JupyterLab (--jp-*),
+   поэтому панель корректно выглядит и в светлой, и в тёмной теме. */
+
+.jp-StileLabPanel {
+  overflow-y: auto;
+  padding: 0;
+}
+
+.jp-StileLab-root {
+  padding: 8px 10px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.jp-StileLab-header {
+  font-size: var(--jp-ui-font-size2);
+  font-weight: 600;
+  color: var(--jp-ui-font-color1);
+  padding: 4px 2px;
+}
+
+.jp-StileLab-section {
+  border: 1px solid var(--jp-border-color1);
+  border-radius: 4px;
+  padding: 8px 10px 10px;
+  margin: 0;
+}
+
+.jp-StileLab-section > legend {
+  font-size: var(--jp-ui-font-size1);
+  font-weight: 600;
+  color: var(--jp-ui-font-color1);
+  padding: 0 4px;
+}
+
+.jp-StileLab-section-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.jp-StileLab-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.jp-StileLab-label {
+  font-size: var(--jp-ui-font-size1);
+  color: var(--jp-ui-font-color0);
+  flex: 1 1 auto;
+}
+
+.jp-StileLab-input {
+  flex: 0 0 130px;
+  max-width: 130px;
+  font-size: var(--jp-ui-font-size1);
+  padding: 3px 6px;
+  border: 1px solid var(--jp-border-color1);
+  border-radius: 3px;
+  background: var(--jp-input-background);
+  color: var(--jp-ui-font-color0);
+}
+
+.jp-StileLab-checkbox {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--jp-brand-color1);
+}
+
+.jp-StileLab-button {
+  font-size: var(--jp-ui-font-size1);
+  padding: 3px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.jp-StileLab-reset {
+  align-self: stretch;
+}
+
+.jp-StileLab-preset-save {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.jp-StileLab-preset-save .jp-StileLab-input {
+  flex: 1 1 auto;
+  max-width: none;
+}
+
+.jp-StileLab-preset-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.jp-StileLab-preset-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.jp-StileLab-preset-name {
+  flex: 1 1 auto;
+  font-size: var(--jp-ui-font-size1);
+  color: var(--jp-ui-font-color0);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.jp-StileLab-empty {
+  font-size: var(--jp-ui-font-size0);
+  color: var(--jp-ui-font-color2);
+  font-style: italic;
+}

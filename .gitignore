@@ -1,0 +1,8 @@
+node_modules
+lib
+tsconfig.tsbuildinfo
+.venv
+__pycache__
+*.egg-info
+stile_lab/labextension
+.jupyter-cache

@@ -1,0 +1,26 @@
+[33m(Deprecated) 'jupyter labextension build' is deprecated, use 'jupyter-builder build' instead.
+ [0m
+[33m@jupyterlab/core-meta was not found in node_modules. This extension declares a devDependency on @jupyterlab/builder@4.0.x, which is a legacy package so core-meta 4.0.x will be used instead of the latest release.  To avoid this, add @jupyter/builder as a devDependency instead of @jupyterlab/builder.
+ [0m
+Building extension in .
+
+Compilation starting…
+
+
+Compilation finished
+
+asset 509.ea69c88e00eae67c8366.js?v=ea69c88e00eae67c8366 11.1 KiB [emitted] [immutable] [minimized]
+asset remoteEntry.166ab29a361b27a2be2f.js 6.31 KiB [emitted] [immutable] [minimized] (name: stile-lab)
+asset third-party-licenses.json 20 bytes [emitted]
+runtime modules 16.7 KiB 10 modules
+built modules 168 bytes (consume-shared) 22.1 KiB (javascript) 42 bytes (share-init) [built]
+  consume-shared-module modules 168 bytes
+    consume shared module (default) @jupyterlab/application@^4.0.13 (singleton) 42 bytes [built] [code generated]
+    consume shared module (default) @jupyterlab/apputils@^4.1.13 (singleton) 42 bytes [built] [code generated]
+    consume shared module (default) @jupyterlab/settingregistry@^4.0.13 (singleton) 42 bytes [built] [code generated]
+    consume shared module (default) @lumino/widgets@^2.0.1 (singleton) 42 bytes [built] [code generated]
+  javascript modules 22.1 KiB
+    container entry 42 bytes [built] [code generated]
+    ./lib/index.js 22 KiB [built] [code generated]
+  provide shared module (default) stile-lab@0.1.0 = ./lib/index.js 42 bytes [built] [code generated]
+webpack 5.113.0 compiled successfully in 569 ms
