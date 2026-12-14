@@ -7,3 +7,5 @@ __pycache__
 stile_lab/labextension
 .jupyter-cache
 .npmrc
+package-lock.json
+*.log
