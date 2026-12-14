@@ -1,7 +1,7 @@
 {
   "name": "stile-lab",
   "version": "0.1.0",
-  "description": "Visual and functional interface customizer for JupyterLab",
+  "description": "Visual and functional interface customizer for JupyterLab 3.x",
   "homepage": "https://github.com/nbarp/stile-lab",
   "keywords": [
     "jupyter",
@@ -23,7 +23,6 @@
     "build:lib": "tsc",
     "build": "jupyter labextension build .",
     "watch:lib": "tsc -w",
-    "install:ext": "jupyter labextension install ./stile_lab/labextension --no-build",
     "clean:lib": "rimraf lib tsconfig.tsbuildinfo",
     "clean:labextension": "rimraf stile_lab/labextension",
     "clean": "npm run clean:lib && npm run clean:labextension"
@@ -34,15 +33,17 @@
     "outputDir": "stile_lab/labextension"
   },
   "dependencies": {
-    "@jupyterlab/application": "^4.0.0",
-    "@jupyterlab/apputils": "^4.0.0",
-    "@jupyterlab/settingregistry": "^4.0.0",
-    "@lumino/widgets": "^2.0.0"
+    "@jupyterlab/application": "^3.6.0",
+    "@jupyterlab/apputils": "^3.6.0",
+    "@jupyterlab/settingregistry": "^3.6.0",
+    "@lumino/widgets": "^1.37.0"
   },
   "devDependencies": {
-    "@jupyterlab/builder": "^4.0.0",
-    "@types/react": "^18.0.26",
+    "@jupyterlab/builder": "^3.6.0",
+    "@types/node": "~16.18.88",
     "rimraf": "~3.0.2",
-    "typescript": "~5.2.2"
+    "typescript": "~4.9.5",
+    "webpack": "~5.75.0"
   }
 }
+
