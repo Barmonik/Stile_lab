@@ -1,4 +1,9 @@
 #!/usr/bin/env bash
+# Самолечение Windows-окончаний (CRLF): если файл перенесён/сохранён в Windows,
+# приводим себя к Unix (LF) и перезапускаемся уже чистыми. Важно запускать
+# через "bash hot-install.sh" (при "./hot-install.sh" с CRLF сломается shebang).
+# Последний токен строки — комментарий, поэтому сам он от \r не страдает.
+grep -q $'\r' "$0" 2>/dev/null && sed -i $'s/\r$//' "$0" >/dev/null 2>&1 && exec bash "$0" "$@" # self-heal CRLF
 # Stile Lab — «горячая» установка в ЗАПУЩЕННЫЙ JupyterLab БЕЗ рестарта сервера.
 #
 # Копирует только собранные ассеты (stile_lab/labextension) в
@@ -31,10 +36,11 @@ JUPYTER_BIN="$(command -v jupyter)"
 PREFIX="$(dirname "$(dirname "$JUPYTER_BIN")")"
 LABEXT_DIR="$PREFIX/share/jupyter/labextensions"
 COPY_OK=0
-if mkdir -p "$LABEXT_DIR/stile-lab" 2>/dev/null && cp -r stile_lab/labextension/. "$LABEXT_DIR/stile-lab/" 2>/dev/null; then
+if rm -rf "$LABEXT_DIR/stile-lab" 2>/dev/null && mkdir -p "$LABEXT_DIR/stile-lab" 2>/dev/null && cp -r stile_lab/labextension/. "$LABEXT_DIR/stile-lab/" 2>/dev/null; then
   COPY_OK=1
 elif command -v sudo >/dev/null 2>&1; then
   echo "Недостаточно прав на $LABEXT_DIR — повторяю через sudo (может потребоваться пароль)..."
+  sudo rm -rf "$LABEXT_DIR/stile-lab"
   sudo mkdir -p "$LABEXT_DIR/stile-lab"
   sudo cp -r stile_lab/labextension/. "$LABEXT_DIR/stile-lab/"
   COPY_OK=1
